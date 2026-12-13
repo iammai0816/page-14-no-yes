@@ -1,6 +1,6 @@
 from pathlib import Path
 
-LINE = "Funny how we're 'a family' over Friday pizza, but when I needed one day for my actual family, you replied with the PTO policy PDF and no yes."
+LINE = "We're 'a family' over Friday pizza, but when my actual family needed one day from me, you replied with the PTO policy PDF, page 14 highlighted, and no yes."
 
 assert 1 <= len(LINE) <= 200
 assert "\n" not in LINE and LINE.strip() == LINE
